@@ -14,7 +14,7 @@ http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 #EXTINF:-1 tvg-id="SBT NACIONAL.br@SD" tvg-name="SBT NACIONAL" tvg-logo="https://logodownload.org/wp-content/uploads/2013/12/sbt-logo.png" group-title="TV ABERTA",SBT NACIONAL
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 #EXTINF:-1 tvg-id="SBT.br@SD" tvg-name="SBT" tvg-logo="https://logodownload.org/wp-content/uploads/2013/12/sbt-logo.png" group-title="TV ABERTA",SBT 
-https://np.s25-cloudfront-net.lat/temp/sbt.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/sbt.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br@SD" tvg-name="SBTNews" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/SBT%20News%20logo.svg" group-title="TV ABERTA",SBT News 
 https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:-1 tvg-id="RecordTV.br@SD" tvg-name="RecordTV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="TV ABERTA",Record TV 
@@ -22,7 +22,7 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u
 #EXTINF:-1 tvg-id="RecordTV.br@SD" tvg-name="RecordTV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="TV ABERTA",Record TV
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-id="Band.br@SD" tvg-name="Band" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/band-br.png" group-title="TV ABERTA",BAND
-https://np.s25-cloudfront-net.lat/temp/band.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/band.m3u8
 #EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-name="RedeTV" tvg-logo="https://i.imgur.com/ZJgD38F.png" group-title="TV ABERTA",Rede TV! 
 http://170.83.16.50/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-name="RedeTV" tvg-logo="https://i.imgur.com/ZJgD38F.png" group-title="TV ABERTA",Rede TV! 
@@ -122,29 +122,29 @@ http://186.219.52.187/jp_news/index.m3u8
 
 # --- ESPORTES ---
 #EXTINF:-1 tvg-id="ESPN.br@SD" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/ESPN_logo.png" group-title="ESPORTES",ESPN
-https://np.s25-cloudfront-net.lat/temp/espn.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/espn.m3u8
 #EXTINF:-1 tvg-id="ESPN2.br@SD" tvg-name="ESPN2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Espn-2-hd-logo.png" group-title="ESPORTES",ESPN2
-https://np.s25-cloudfront-net.lat/temp/espn2.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/espn2.m3u8
 #EXTINF:-1 tvg-id="ESPN3.br@SD" tvg-name="ESPN3" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Espn3.png" group-title="ESPORTES",ESPN3
-https://np.s25-cloudfront-net.lat/temp/espn3.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/espn3.m3u8
 #EXTINF:-1 tvg-id="ESPN4.br@SD" tvg-name="ESPN4" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/ESPN_4_logo.svg" group-title="ESPORTES",ESPN4
-https://np.s25-cloudfront-net.lat/temp/espn4.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/espn4.m3u8
 #EXTINF:-1 tvg-id="SPORTTV.br@SD" tvg-name="SPORTTV" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/SporTV%202021.png" group-title="ESPORTES",SPORTTV
-https://np.s25-cloudfront-net.lat/temp/sportv.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/sportv.m3u8
 #EXTINF:-1 tvg-id="SPORTTV2.br@SD" tvg-name="SPORTTV2" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/SporTV_2_logotipo.png" group-title="ESPORTES",SPORTTV2
-https://np.s25-cloudfront-net.lat/temp/sportv2.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/sportv2.m3u8
 #EXTINF:-1 tvg-id="SPORTTV3.br@SD" tvg-name="SPORTTV3" tvg-logo="https://www.tvlogo.org/brazil/sportv3-br.png" group-title="ESPORTES",SPORTTV3
-https://np.s25-cloudfront-net.lat/temp/sportv3.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/sportv3.m3u8
 #EXTINF:-1 tvg-id="PremiereClubes.br@SD" tvg-name="PremiereClubes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png" group-title="ESPORTES",Premiere Clubes 
-https://np.s25-cloudfront-net.lat/temp/premiere.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/premiere.m3u8
 #EXTINF:-1 tvg-id="Premiere2.br@SD" tvg-name="Premiere2" tvg-logo="https://images.seeklogo.com/logo-png/18/1/premiere-2-logo-png_seeklogo-189179.png" group-title="ESPORTES",Premiere 2 
-https://np.s25-cloudfront-net.lat/temp/premiere2.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/premiere2.m3u8
 #EXTINF:-1 tvg-id="Premiere3.br@SD" tvg-name="Premiere3" tvg-logo="https://images.seeklogo.com/logo-png/22/1/premiere-3-2008-logo-png_seeklogo-223835.png" group-title="ESPORTES",Premiere 3
-https://np.s25-cloudfront-net.lat/temp/premiere3.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/premiere3.m3u8
 #EXTINF:-1 tvg-id="Premiere4.br@SD" tvg-name="Premiere4" tvg-logo="https://images.seeklogo.com/logo-png/23/1/premiere-4-logo-png_seeklogo-231189.png" group-title="ESPORTES",Premiere 4
-https://np.s25-cloudfront-net.lat/temp/premiere4.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/premiere4.m3u8
 #EXTINF:-1 tvg-id="Premiere5.br@SD" tvg-name="Premiere5" tvg-logo="https://iconape.com/wp-content/png_logo_vector/premiere-5-logo.png" group-title="ESPORTES",Premiere 5 
-https://np.s25-cloudfront-net.lat/temp/premiere5.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/premiere5.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD" tvg-name="BandSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png" group-title="ESPORTES",Band Sports 
 http://45.162.64.114/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD" tvg-name="BandSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png" group-title="ESPORTES",Band Sports 
@@ -152,15 +152,15 @@ http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br@SD" tvg-name="CazeTV"  tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/64/Caz%C3%A9TV_logo.svg/1280px-Caz%C3%A9TV_logo.svg.png" group-title="ESPORTES",CazeTV  
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/720p-cc/index.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br@SD" tvg-name="CazeTV"  tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/64/Caz%C3%A9TV_logo.svg/1280px-Caz%C3%A9TV_logo.svg.png" group-title="ESPORTES",CazeTV 2
-https://np.s25-cloudfront-net.lat/temp/caze2.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/caze2.m3u8
 #EXTINF:-1 tvg-id="PARAMOUNTPLUS.br@SD" tvg-name="PARAMOUNTPLUS"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Paramount%2B_Logo.png" group-title="ESPORTES",PARAMOUNT PLUS 
-https://np.s25-cloudfront-net.lat/temp/paramountplus.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/paramountplus.m3u8
 #EXTINF:-1 tvg-id="AMAZONPRIMEVIDEO.br@SD" tvg-name="AMAZONPRIMEVIDEO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/Primevideo2024.png" group-title="ESPORTES",AMAZON PRIME VIDEO 
-https://np.s25-cloudfront-net.lat/temp/primevideo.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/primevideo.m3u8
 #EXTINF:-1 tvg-id="AMAZONPRIMEVIDEO2.br@SD" tvg-name="AMAZONPRIMEVIDEO2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/Primevideo2024.png" group-title="ESPORTES",AMAZON PRIME VIDEO 2 
-https://np.s25-cloudfront-net.lat/temp/primevideo2.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/primevideo2.m3u8
 #EXTINF:-1 tvg-id="COMBATE.br@SD" tvg-name="COMBATE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ed/Canal-combate-logo.png" group-title="ESPORTES",COMBATE 
-https://np.s25-cloudfront-net.lat/temp/combate.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/combate.m3u8
 
 # --- FILMES E SÉRIES ---
 #EXTINF:-1 tvg-id="TVSeries.br@SD" tvg-name="TVSeries" group-title="FILMES E SÉRIES",TV Series 1 As Panteras 
@@ -170,27 +170,27 @@ https://canaleducacao-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="KuriakosCine.pt@SD" tvg-name="KuriakosCineo" group-title="FILMES E SÉRIES",Kuriakos Cine 
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Megapix.br@SD" tvg-name="Megapix" group-title="FILMES",MEGAPIX
-https://np.s25-cloudfront-net.lat/temp/megapix.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/megapix.m3u8
 #EXTINF:-1 tvg-id="space.br@SD" tvg-name="SPACE" group-title="FILMES",SPACE 
-https://np.s25-cloudfront-net.lat/temp/space.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/space.m3u8
 #EXTINF:-1 tvg-id="MegaCineTV.do@HD" group-title= "Movies",Mega Cine TV 
 https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
 #EXTINF:-1 tvg-id="TelecinePipoca.br@SD" group-title="FILMES E SÉRIES",Telecine Pipoca 
-https://np.s25-cloudfront-net.lat/temp/telecinepipoca.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/telecinepipoca.m3u8
 #EXTINF:-1 tvg-id="TelecineFun.br@SD" group-title="FILMES E SÉRIES",Telecine Fun
-https://np.s25-cloudfront-net.lat/temp/telecinefun.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/telecinefun.m3u8
 #EXTINF:-1 tvg-id="TelecineCult.br@SD" group-title="FILMES E SÉRIES",Telecine Cult 
-https://np.s25-cloudfront-net.lat/temp/telecinecult.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/telecinecult.m3u8
 #EXTINF:-1 tvg-id="TelecineAction.br@SD" group-title="FILMES E SÉRIES",Telecine Action
-https://np.s25-cloudfront-net.lat/temp/telecineaction.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/telecineaction.m3u8
 #EXTINF:-1 tvg-id="TelecinePremium.br@SD" group-title="FILMES E SÉRIES",Telecine Premium 
-https://np.s25-cloudfront-net.lat/temp/telecinepremium.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/telecinepremium.m3u8
 #EXTINF:-1 tvg-id="TelecineTouch.br@SD" group-title="FILMES E SÉRIES",Telecine Touch 
-https://np.s25-cloudfront-net.lat/temp/telecinetouch.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/telecinetouch.m3u8
 #EXTINF:-1 tvg-id="TNT.br@SD" group-title="FILMES E SÉRIES",TNT 
-https://np.s25-cloudfront-net.lat/temp/tntseries.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/tntseries.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.br@SD" group-title="FILMES E SÉRIES",TNT Novelas 
-https://np.s25-cloudfront-net.lat/temp/tntnovelas.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/tntnovelas.m3u8
 #EXTINF:-1 tvg-id="FilmesSuspense.us@BR" group-title="FILMES E SÉRIES",Filmes Suspense
 https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCineClassicos.us@BR" group-title="FILMES E SÉRIES",Pluto TV Cine Clássicos
@@ -292,9 +292,9 @@ https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.br@SD" group-title="INFANTIL",Cartoon Network (720p)
 https://7e81efda814711904acd3dfccfd1c824.s25-cloudfront-net.lat/stream/5ea02d3d86e84200ee0d68f72da3913e/cartoonnetwork.txt.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids 4K" tvg-logo="http://tjtor8411.com/static/logos/canais/discoverykids.png" group-title="INFANTIL",Discovery Kids 
-https://np.s25-cloudfront-net.lat/temp/discoverykids.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/discoverykids.m3u8
 #EXTINF:-1 tvg-name="cartoonnetwork" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Cartoon_Network_logo.png?utm_source=chatgpt.com" group-title="INFANTIL",Cartoon Network
-https://np.s25-cloudfront-net.lat/temp/cartoonnetwork.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/cartoonnetwork.m3u8
 
 # --- DOCUMENTÁRIOS ---
 #EXTINF:-1 tvg-id="TerraViva.br@SD" group-title="DOCUMENTÁRIOS",Terra Viva (720p)
@@ -320,7 +320,7 @@ https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="http://tjtor8411.com/images/42c58ab1d6e79befc171ea4f555ca500.png" group-title="DOCUMENTÁRIOS",Animal Planet
 https://np.s25-cloudfront-net.lat/temp/animalplanet.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="http://tjtor8411.com/static/logos/canais/discoverychannel.png" group-title="DOCUMENTÁRIOS",Discovery Channel
-https://np.s25-cloudfront-net.lat/temp/discovery_channel_hd.m3u8
+https://np.sv-nl-05-cloudfront-net.lat/temp/discovery_channel_hd.m3u8
 #EXTINF:-1 tvg-name="Discovery Science" tvg-logo="http://tjtor8411.com/static/logos/canais/discoveryh%26h.png" group-title="DOCUMENTÁRIOS",Discovery Science
 https://77e234bed854e2db79e8e97865a83877.s25-cloudfront-net.lat/stream/2a920c526876d7d1c8308c09080c5df4/error.m3u8
 #EXTINF:-1 tvg-name="Discovery Science 4K" tvg-logo="http://tjtor8411.com/static/logos/canais/discoveryscience.png" group-title="DOCUMENTÁRIOS",Discovery Science 4K

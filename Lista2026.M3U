@@ -2,7 +2,7 @@
 
 # --- TV ABERTA ---
 #EXTINF:-1 tvg-id="GLOBOSP.br@SD" tvg-name="GLOBOSP" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="TV ABERTA",TV GLOBO SP
-https://np.s25-cloudfront-net.lat/temp/globosp.m3u8
+http://np.s05-cloudfront-net.lat/temp/globosp.m3u8
 #EXTINF:-1 tvg-id="GLOBORJ.br@SD" tvg-name="GLOBORJ" tvg-name="TV Globo RJ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="TV ABERTA",TV GLOBO RJ
 https://np.s25-cloudfront-net.lat/temp/globorj.m3u8
 #EXTINF:-1 tvg-id="GLOBORS.br@SD" tvg-name="TV Globo RS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png" group-title="TV ABERTA",TV GLOBO RS

@@ -124,11 +124,11 @@ https://atlas.mediastream.best/live/secure/f7agRVb2F37injkB20KyFxmNFDYIEDbtlcIwU
 #EXTINF:-1 tvg-id="SPORTTV.br@SD" tvg-name="SPORTTV" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/SporTV%202021.png" group-title="ESPORTES",SPORTTV
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc_video_6_0_8373913.mp4?m=1782205422.m3u8
 #EXTINF:-1 tvg-id="SPORTTV2.br@SD" tvg-name="SPORTTV2" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/SporTV_2_logotipo.png" group-title="ESPORTES",SPORTTV2
-https://np.sv-nl-05-cloudfront-net.lat/temp/sportv2.m3u8
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc_audio_6_0_26834002.mp4?m=1743101164.m3u8
 #EXTINF:-1 tvg-id="SPORTTV3.br@SD" tvg-name="SPORTTV3" tvg-logo="https://www.tvlogo.org/brazil/sportv3-br.png" group-title="ESPORTES",SPORTTV3
-https://np.sv-nl-05-cloudfront-net.lat/temp/sportv3.m3u8
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc_audio_6_0_26834178.mp4?m=1743101165.m3u8
 #EXTINF:-1 tvg-id="PremiereClubes.br@SD" tvg-name="PremiereClubes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png" group-title="ESPORTES",Premiere Clubes 
-https://np.sv-nl-05-cloudfront-net.lat/temp/premiere.m3u8
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc_audio_7_0_22973982.mp4?m=1751498666.m3u8
 #EXTINF:-1 tvg-id="Premiere2.br@SD" tvg-name="Premiere2" tvg-logo="https://images.seeklogo.com/logo-png/18/1/premiere-2-logo-png_seeklogo-189179.png" group-title="ESPORTES",Premiere 2 
 https://np.sv-nl-05-cloudfront-net.lat/temp/premiere2.m3u8
 #EXTINF:-1 tvg-id="Premiere3.br@SD" tvg-name="Premiere3" tvg-logo="https://images.seeklogo.com/logo-png/22/1/premiere-3-2008-logo-png_seeklogo-223835.png" group-title="ESPORTES",Premiere 3

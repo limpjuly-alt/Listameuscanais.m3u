@@ -79,7 +79,7 @@ https://np.sv-nl-07-cloudfront-net.lat/temp/sportv.m3u8
 https://np.sv-nl-07-cloudfront-net.lat/temp/sportv2.m3u8
 #EXTINF:-1 tvg-id="SPORTTV3.br@SD" tvg-name="SPORTTV3" tvg-logo="https://www.tvlogo.org/brazil/sportv3-br.png" group-title="ESPORTES",SPORTTV3
 https://np.sv-nl-07-cloudfront-net.lat/temp/sportv3.m3u8
-#EXTINF:-1 tvg-id="PremiereClubes.br@SD" tvg-name="PremiereClubes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png" group-title="ESPORTES",Premiere Clubes 
+#EXTINF:-1 tvg-id="PremiereClubes.br@SD" tvg-name="Premiere" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Premiere_%282017%29_logo.png" group-title="ESPORTES",Premiere 
 https://np.sv-nl-07-cloudfront-net.lat/temp/premiere.m3u8
 #EXTINF:-1 tvg-id="Premiere2.br@SD" tvg-name="Premiere2" tvg-logo="https://images.seeklogo.com/logo-png/18/1/premiere-2-logo-png_seeklogo-189179.png" group-title="ESPORTES",Premiere 2 
 https://np.sv-nl-07-cloudfront-net.lat/temp/premiere2.m3u8

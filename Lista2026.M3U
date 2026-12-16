@@ -465,22 +465,8 @@ https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 https://np.sv-nl-07-cloudfront-net.lat/temp/ae.m3u8
 #EXTINF:-1 tvg-name="AMC 4K" tvg-logo="http://tjtor8411.com/static/logos/canais/amc.png" group-title="VARIEDADES",AMC 4K
 https://np.sv-nl-07-cloudfront-net.lat/temp/amc.m3u8
-
-# --- GOVERNO E EDUCAÇÃO ---
-#EXTINF:-1 tvg-id="CanalEducacao.br@SD" group-title="GOVERNO E EDUCAÇÃO",Canal Educacao (720p)
-http://45.162.64.114/CANAL_EDUCACAO/index.m3u8
-#EXTINF:-1 tvg-id="CanalEducacao.br@SD" group-title="GOVERNO E EDUCAÇÃO",Canal Educacao (720p)
-http://45.177.114.115/CANAL_EDUCACAO/index.m3u8
-#EXTINF:-1 tvg-id="CanalEducacao.br@SD" group-title="GOVERNO E EDUCAÇÃO",Canal Educacao (720p)
-http://168.197.104.22/CANAL_EDUCACAO/index.m3u8
-#EXTINF:-1 tvg-id="CanalGov.br@SD" group-title="GOVERNO E EDUCAÇÃO",Canal Gov (720p)
-http://168.197.104.22/TV_BRASIL_2/index.m3u8
-#EXTINF:-1 tvg-id="CanalGov.br@SD" group-title="GOVERNO E EDUCAÇÃO",Canal Gov (720p)
-http://45.177.114.115/TV_BRASIL_2/index.m3u8
 #EXTINF:-1 tvg-id="CanalGov.br@SD" group-title="GOVERNO E EDUCAÇÃO",Canal Gov (720p)
 https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="CanalSaude.br@SD" group-title="GOVERNO E EDUCAÇÃO",Canal Saude
-https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
 
 
 

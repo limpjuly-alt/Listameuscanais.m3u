@@ -90,8 +90,6 @@ https://np.sv-nl-07-cloudfront-net.lat/temp/premiere4.m3u8
 #EXTINF:-1 tvg-id="Premiere5.br@SD" tvg-name="Premiere5" tvg-logo="https://iconape.com/wp-content/png_logo_vector/premiere-5-logo.png" group-title="ESPORTES",Premiere 5 
 https://np.sv-nl-07-cloudfront-net.lat/temp/premiere5.m3u8
 #EXTINF:-1 tvg-id="BandSports.br@SD" tvg-name="BandSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png" group-title="ESPORTES",Band Sports 
-http://45.162.64.114/BAND_SPORTS/index.m3u8
-#EXTINF:-1 tvg-id="BandSports.br@SD" tvg-name="BandSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png" group-title="ESPORTES",Band Sports 
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br@SD" tvg-name="CazeTV"  tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/64/Caz%C3%A9TV_logo.svg/1280px-Caz%C3%A9TV_logo.svg.png" group-title="ESPORTES",CazeTV  
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/720p-cc/index.m3u8
@@ -99,9 +97,7 @@ https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/720p-cc/index.m3u
 https://np.sv-nl-07-cloudfront-net.lat/temp/caze2.m3u8
 #EXTINF:-1 tvg-id="PARAMOUNTPLUS.br@SD" tvg-name="PARAMOUNTPLUS"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/Paramount%2B_Logo.png" group-title="ESPORTES",PARAMOUNT PLUS 
 https://np.sv-nl-07-cloudfront-net.lat/temp/paramountplus.m3u8
-#EXTINF:-1 tvg-id="AMAZONPRIMEVIDEO.br@SD" tvg-name="AMAZONPRIMEVIDEO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/Primevideo2024.png" group-title="ESPORTES",AMAZON PRIME VIDEO 
-https://np.sv-nl-07-cloudfront-net.lat/temp/primevideo.m3u8
-#EXTINF:-1 tvg-id="AMAZONPRIMEVIDEO2.br@SD" tvg-name="AMAZONPRIMEVIDEO2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/Primevideo2024.png" group-title="ESPORTES",AMAZON PRIME VIDEO 2 
+#EXTINF:-1 tvg-id="AMAZONPRIMEVIDEO2.br@SD" tvg-name="AMAZONPRIMEVIDEO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c7/Primevideo2024.png" group-title="ESPORTES",AMAZON PRIME VIDEO  
 https://np.sv-nl-07-cloudfront-net.lat/temp/primevideo2.m3u8
 #EXTINF:-1 tvg-id="COMBATE.br@SD" tvg-name="COMBATE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ed/Canal-combate-logo.png" group-title="ESPORTES",COMBATE 
 https://np.sv-nl-07-cloudfront-net.lat/temp/combate.m3u8
@@ -182,8 +178,6 @@ https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTerrorTrash.us@BR" group-title="FILMES E SÉRIES",Pluto TV Terror Trash
 https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.br@SD" group-title="FILMES E SÉRIES",Sony Movies 
-http://45.162.64.114/SONY_MOVIES/index.m3u8
-#EXTINF:-1 tvg-id="SonyMovies.br@SD" group-title="FILMES E SÉRIES",Sony Movies 
 http://170.83.16.50/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="SonyOneCinema.br@SD" group-title="FILMES E SÉRIES",Sony One Cinema 
 https://spt-sonyoneclassicas-1-br.samsung.wurl.tv/2000.m3u8
@@ -212,19 +206,7 @@ https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8
 
 # --- INFANTIL ---
 #EXTINF:-1 tvg-id="TVRaTimBum.br@SD" group-title="INFANTIL",TV Ra Tim Bum (720p)
-http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8
-#EXTINF:-1 tvg-id="TVRaTimBum.br@SD" group-title="INFANTIL",TV Ra Tim Bum (720p)
-http://45.190.28.50/RATIMBUM/index.m3u8
-#EXTINF:-1 tvg-id="TVRaTimBum.br@SD" group-title="INFANTIL",TV Ra Tim Bum (720p)
-http://168.197.104.22/RA_TIM_BUM/index.m3u8
-#EXTINF:-1 tvg-id="TVRaTimBum.br@SD" group-title="INFANTIL",TV Ra Tim Bum (720p)
-http://170.83.49.66:8083/TVRATIMBUMHD/index.m3u8
-#EXTINF:-1 tvg-id="TVRaTimBum.br@SD" group-title="INFANTIL",TV Ra Tim Bum (720p)
 http://186.219.52.187/ratimbum/index.m3u8
-#EXTINF:-1 tvg-id="TVRaTimBum.br@SD" group-title="INFANTIL",TV Ra Tim Bum (576p)
-http://45.162.64.114/RA_TIM_BUM/index.m3u8
-#EXTINF:-1 tvg-id="BoxKidsTV.br@SD" group-title="INFANTIL",Box Kids TV (720p)
-http://45.190.28.50/BOX_KIDS_HD/index.m3u8
 #EXTINF:-1 tvg-id="GospelCartoon.br@SD" group-title="INFANTIL",Gospel Cartoon (360p)
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-id="KuriakosKids.pt@SD" group-title="INFANTIL",Kuriakos Kids (1080p)
@@ -234,7 +216,7 @@ https://x1colegal.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="NickToonsBrasil.br@SD" group-title="INFANTIL",NickToons Brasil (480p)
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.br@SD" group-title="INFANTIL",Cartoon Network (720p)
-https://7e81efda814711904acd3dfccfd1c824.s25-cloudfront-net.lat/stream/5ea02d3d86e84200ee0d68f72da3913e/cartoonnetwork.txt.m3u8
+https://np.sv-nl-07-cloudfront-net.lat/temp/cartoonnetwork.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids 4K" tvg-logo="http://tjtor8411.com/static/logos/canais/discoverykids.png" group-title="INFANTIL",Discovery Kids 
 https://np.sv-nl-07-cloudfront-net.lat/temp/discoverykids.m3u8
 #EXTINF:-1 tvg-name="cartoonnetwork" tvg-logo="https://commons.wikimedia.org/wiki/Special:Redirect/file/Cartoon_Network_logo.png?utm_source=chatgpt.com" group-title="INFANTIL",Cartoon Network
@@ -243,12 +225,8 @@ https://np.sv-nl-07-cloudfront-net.lat/temp/cartoonnetwork.m3u8
 # --- DOCUMENTÁRIOS ---
 #EXTINF:-1 tvg-id="TerraViva.br@SD" group-title="DOCUMENTÁRIOS",Terra Viva (720p)
 http://170.83.16.50/TERRA_VIVA/index.m3u8
-#EXTINF:-1 tvg-id="TerraViva.br@SD" group-title="DOCUMENTÁRIOS",Terra Viva (720p)
-http://170.83.49.66:8083/TERRAVIVAHD/index.m3u8
 #EXTINF:-1 tvg-id="AgroMais.br@SD" group-title="DOCUMENTÁRIOS",AgroMais (720p)
 http://170.83.16.50/AGRO_MAIS/index.m3u8
-#EXTINF:-1 tvg-id="CanaldoBoi.br@SD" group-title="DOCUMENTÁRIOS",Canal do Boi (720p)
-http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-id="CanaldoBoi.br@SD" group-title="DOCUMENTÁRIOS",Canal do Boi (720p)
 http://186.219.52.187/canal_do_boi/index.m3u8
 #EXTINF:-1 tvg-id="CanalRural.br@SD" group-title="DOCUMENTÁRIOS",Canal Rural (720p)
@@ -264,7 +242,7 @@ https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="http://tjtor8411.com/images/42c58ab1d6e79befc171ea4f555ca500.png" group-title="DOCUMENTÁRIOS",Animal Planet
 https://np.sv-nl-07-cloudfront-net.lat/temp/animalplanet.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="http://tjtor8411.com/static/logos/canais/discoverychannel.png" group-title="DOCUMENTÁRIOS",Discovery Channel
-https://np.sv-nl-07-cloudfront-net.lat/temp/discovery_channel_hd.m3u8
+https://np.sv-nl-07-cloudfront-net.lat/temp/discoverychannel.m3u8
 #EXTINF:-1 tvg-name="Discovery Science" tvg-logo="http://tjtor8411.com/static/logos/canais/discoveryh%26h.png" group-title="DOCUMENTÁRIOS",Discovery Science
 https://np.sv-nl-07-cloudfront-net.lat/temp/discoveryscience.m3u8
 #EXTINF:-1 tvg-name="Discovery Turbo 4K" tvg-logo="http://tjtor8411.com/static/logos/canais/discoveryturbo.png" group-title="DOCUMENTÁRIOS",Discovery Turbo
@@ -275,24 +253,8 @@ https://np.sv-nl-07-cloudfront-net.lat/temp/discoveryworld.m3u8
 # --- RELIGIOSOS ---
 #EXTINF:-1 tvg-id="RedeGospel.br@SD" group-title="RELIGIOSOS",Rede Gospel (1080p)
 https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeGospel.br@SD" group-title="RELIGIOSOS",Rede Gospel (1080p)
-https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RedeGospel.br@SD" group-title="RELIGIOSOS",Rede Gospel (720p)
-http://45.177.114.115/REDE_GOSPEL/index.m3u8
-#EXTINF:-1 tvg-id="RedeGospel.br@SD" group-title="RELIGIOSOS",Rede Gospel (720p)
-http://170.83.49.66:8083/REDEGOSPELHD/index.m3u8
 #EXTINF:-1 tvg-id="RITTV.br@SD" group-title="RELIGIOSOS",RIT TV (1080p)
 https://acesso.ecast.site:3648/live/ritlive.m3u8
-#EXTINF:-1 tvg-id="RITTV.br@SD" group-title="RELIGIOSOS",RIT TV (720p)
-http://170.83.49.66:8083/RITHD/index.m3u8
-#EXTINF:-1 tvg-id="TVCancaoNova.br@SD" group-title="RELIGIOSOS",TV Cancao Nova (720p)
-http://45.162.64.114/CANCAO_NOVA/index.m3u8
-#EXTINF:-1 tvg-id="TVCancaoNova.br@SD" group-title="RELIGIOSOS",TV Cancao Nova (720p)
-http://45.190.28.50/CANCAO_NOVA_HD/index.m3u8
-#EXTINF:-1 tvg-id="TVCancaoNova.br@SD" group-title="RELIGIOSOS",TV Cancao Nova (720p)
-http://138.255.2.6:8084/CANCAONOVA/index.m3u8
-#EXTINF:-1 tvg-id="TVCancaoNova.br@SD" group-title="RELIGIOSOS",TV Cancao Nova (720p)
-http://168.197.104.22/CANCAO_NOVA/index.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br@SD" group-title="RELIGIOSOS",TV Cancao Nova (720p)
 http://170.83.16.50/CANCAO_NOVA/index.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br@SD" group-title="RELIGIOSOS",TV Cancao Nova (720p)
@@ -300,25 +262,9 @@ http://186.219.52.187/cancao_nova/index.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br@SD" group-title="RELIGIOSOS",TV Cancao Nova (720p)
 https://5c65286fc6ace.streamlock.net/cancaonova/CancaoNova.stream_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPaiEterno.br@SD" group-title="RELIGIOSOS",TV Pai Eterno (720p)
-http://45.162.64.114/TV_PAI_ETERNO/index.m3u8
-#EXTINF:-1 tvg-id="TVPaiEterno.br@SD" group-title="RELIGIOSOS",TV Pai Eterno (720p)
-http://45.190.28.50/PAI_ETERNO/index.m3u8
-#EXTINF:-1 tvg-id="TVPaiEterno.br@SD" group-title="RELIGIOSOS",TV Pai Eterno (720p)
-http://168.197.104.22/TV_PAI_ETERNO/index.m3u8
-#EXTINF:-1 tvg-id="TVPaiEterno.br@SD" group-title="RELIGIOSOS",TV Pai Eterno (720p)
 http://186.219.52.187/pai_eterno/index.m3u8
-#EXTINF:-1 tvg-id="TVPaiEterno.br@SD" group-title="RELIGIOSOS",TV Pai Eterno (720p)
-https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 #EXTINF:-1 tvg-id="TVUniversal.br@SD" group-title="RELIGIOSOS",TV Universal (480p)
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeVida.br@SD" group-title="RELIGIOSOS",Rede Vida (720p)
-http://45.190.28.50/REDE_VIDA_HD/index.m3u8
-#EXTINF:-1 tvg-id="RedeVida.br@SD" group-title="RELIGIOSOS",Rede Vida (720p)
-http://138.255.2.6:8084/REDEVIDA/index.m3u8
-#EXTINF:-1 tvg-id="RedeVida.br@SD" group-title="RELIGIOSOS",Rede Vida (720p)
-http://168.197.104.22/REDE_VIDA/index.m3u8
-#EXTINF:-1 tvg-id="RedeVida.br@SD" group-title="RELIGIOSOS",Rede Vida (720p)
-http://170.84.165.204/REDEVIDA_HD/index.m3u8
 #EXTINF:-1 tvg-id="RedeVida.br@SD" group-title="RELIGIOSOS",Rede Vida (720p)
 http://186.219.52.187/rede_vida/index.m3u8
 #EXTINF:-1 tvg-id="BoasNovas.br@SD" group-title="RELIGIOSOS",Boas Novas (1080p)
@@ -329,12 +275,6 @@ http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="GospelMovieTV.br@SD" group-title="RELIGIOSOS",Gospel Movie TV (360p)
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
-#EXTINF:-1 tvg-id="NovoTempo.br@SD" group-title="RELIGIOSOS",Novo Tempo (720p)
-http://45.162.64.114/NOVO_TEMPO/index.m3u8
-#EXTINF:-1 tvg-id="NovoTempo.br@SD" group-title="RELIGIOSOS",Novo Tempo (720p)
-http://45.190.28.50/TV_NOVO_TEMPO/index.m3u8
-#EXTINF:-1 tvg-id="NovoTempo.br@SD" group-title="RELIGIOSOS",Novo Tempo (720p)
-http://168.197.104.22/NOVO_TEMPO/index.m3u8
 #EXTINF:-1 tvg-id="NovoTempo.br@SD" group-title="RELIGIOSOS",Novo Tempo (720p)
 http://186.219.52.187/novo_tempo/index.m3u8
 

@@ -122,7 +122,7 @@ http://186.219.52.187/jp_news/index.m3u8
 
 # --- ESPORTES ---
 #EXTINF:-1 tvg-id="ESPN.br@SD" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/99/ESPN_logo.png" group-title="ESPORTES",ESPN
-https://np.sv-nl-05-cloudfront-net.lat/temp/tv/espn.m3u8
+https://atlas.mediastream.best/live/secure/J6Z2w3P713eoXhAcJBIxC_wdNyZzw59Uops9MDFeMag/1797465210/4276d7e4ba19726b/c_5e9a2f/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.br@SD" tvg-name="ESPN2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Espn-2-hd-logo.png" group-title="ESPORTES",ESPN2
 https://np.sv-nl-05-cloudfront-net.lat/temp/espn2.m3u8
 #EXTINF:-1 tvg-id="ESPN3.br@SD" tvg-name="ESPN3" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Espn3.png" group-title="ESPORTES",ESPN3
